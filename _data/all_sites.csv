@@ -1,0 +1,123 @@
+Author,Year,Latitude (N),Longitude (E),Parameter,Behaviour,"Advance rate, m/year",Region,Context,Period,Behaviour2,rowID
+"Aune et al., 2011",2011,68.844,34.743,age structure,"stationary, retreat",0,Kola Peninsula,latitude,1875-2005,stationary,1
+Brehaut & Brown,2022,65.78,-137.76,Seedling establishment,stationary,nd,Western Canada,latitude,2000-2020,stationary,3
+Brehaut & Brown,2022,66.46,-136.59,Seedling establishment,stationary,nd,Western Canada,latitude,2000-2020,stationary,4
+"Budarina et al., 2011; Glukhova et al., 2011",2011,72.492,101.628,age structure,advance,nd,Eastern Siberia,latitude,1765-2010,advance,5
+Burger et al.,2025,67.9438,-149.7444,"Age structure, seedling density",advance,nd,Alaska,altitude,2001-2022,advance,9
+Burger et al.,2025,67.9465,-149.7461,"Age structure, seedling density",advance,nd,Alaska,altitude,2001-2022,advance,10
+"Caccianiga & Payette, 2006",2006,56.23,-76.75,"tree location, growth and age",advance,nd,Eastern Canada,latitude,1860s-2000,advance,11
+"Caccianiga & Payette, 2006",2006,56.23,-76.75,"tree location, growth form, age structure",stationary,nd,Eastern Canada,latitude,1860s-2000,stationary,12
+"Dalen & Hofgaard, 2005",2005,68.311,18.883,"age structure, height growth",stationary,nd,Fennoscandia,altitude,1960-1990,stationary,13
+"Dalen & Hofgaard, 2005",2005,69.743,23.883,age structure; height growth,retreat,nd,Fennoscandia,altitude,1940-1990,retreat,14
+"Gamache & Payette, 2005",2005,58.06,-75.49,tree location and age,advance,0.02,Eastern Canada,altitude,1984-1999,advance,56
+"Gamache & Payette, 2005",2005,55.55,-76.51,tree location and age,advance,0.05,Eastern Canada,altitude,1962-1999,advance,53
+Dial et al.,2024,68.0759,-148.4687,"Tree cover, remote sensing",stationary,0.06,Alaska,altitude,1970-2015,stationary,31
+"Gamache & Payette, 2005",2005,57.12,-75.58,tree location and age,advance,0.08,Eastern Canada,altitude,1927-1999,advance,55
+"Gamache & Payette, 2005",2005,56.22,-75.44,tree location and age,advance,0.1,Eastern Canada,altitude,1916-1999,advance,54
+Dial et al.,2024,68.6284,-142.4225,"Tree cover, remote sensing",stationary,0.15,Alaska,altitude,1970-2011,stationary,34
+Dial et al.,2024,68.0906,-161.7171,"Tree cover, remote sensing",stationary,0.16,Alaska,altitude,1970-2027,stationary,33
+Dial et al.,2024,67.3935,-161.3073,"Tree cover, remote sensing",advance,0.19,Alaska,altitude,1970-2026,advance,17
+"Payette & Filion, 1985",1985,56.147,-76.567,location and age,advance,0.2,Eastern Canada,altitude,1880-1980,advance,103
+Dial et al.,2024,68.6564,-141.0217,"Tree cover, remote sensing",stationary,0.21,Alaska,altitude,1970-2010,stationary,35
+Dial et al.,2024,67.4012,-161.8825,"Tree cover, remote sensing",stationary,0.24,Alaska,altitude,1970-2028,stationary,18
+Dial et al.,2024,68.0773,-162.3232,"Tree cover, remote sensing",advance,0.24,Alaska,altitude,1970-2031,advance,32
+Dial et al.,2024,67.3741,-160.6505,"Tree cover, remote sensing",advance,0.25,Alaska,altitude,1970-2024,advance,16
+Dial et al.,2024,67.8356,-151.5778,"Tree cover, remote sensing",advance,0.29,Alaska,altitude,1970-2017,advance,28
+Dial et al.,2024,68.7101,-144.8049,"Tree cover, remote sensing",advance,0.3,Alaska,altitude,1970-2012,advance,36
+"Shiyatov, 2003",2003,66.5,65.5,photographs,advance,0.3,Western Siberia,altitude,"1910-2000,
+1962-2002",advance,117
+Dial et al.,2024,67.6914,-161.951,"Tree cover, remote sensing",advance,0.37,Alaska,altitude,1970-2029,advance,25
+"Kirdyanov et al., 2012",2012,70.25,92.75,age structure,advance,0.4,Western Siberia,altitude,1900-2000,advance,69
+Dial et al.,2024,68.0158,-146.6841,"Tree cover, remote sensing",advance,0.42,Alaska,altitude,1970-2013,advance,30
+Dial et al.,2024,67.7742,-150.5062,"Tree cover, remote sensing",advance,0.46,Alaska,altitude,1970-2016,advance,26
+Dial et al.,2024,67.7828,-152.4018,"Tree cover, remote sensing",advance,0.53,Alaska,altitude,1970-2018,advance,27
+Dial et al.,2024,67.6858,-154.5865,"Tree cover, remote sensing",advance,0.58,Alaska,altitude,1970-2019,advance,24
+"Dufour-Tremblay et al., 2012",2012,58.707,-65.991,age structure,advance,nd,Eastern Canada,altitude,1950s-2010,advance,38
+"Dufour-Tremblay et al., 2012",2012,58.707,-65.991,age structure,stationary,0,Eastern Canada,altitude,1950s-2010,stationary,39
+"Esper & Schweingruber, 2004",2004,67.13,60,recruitment pulses,advance,nd,Western Siberia,latitude,1900-2000,advance,42
+"Esper & Schweingruber, 2004",2004,67.82,60.02,recruitment pulses,advance,nd,Western Siberia,latitude,1900-2000,advance,43
+"Esper & Schweingruber, 2004",2004,69.02,83.67,recruitment pulses,advance,nd,Western Siberia,latitude,1900-2000,advance,44
+"Esper & Schweingruber, 2004",2004,69.95,97.62,recruitment pulses,advance,nd,Western Siberia,altitude,1900-2000,advance,45
+"Esper & Schweingruber, 2004",2004,70.52,92.95,recruitment pulses,advance,nd,Western Siberia,altitude,1900-2000,advance,46
+"Esper & Schweingruber, 2004",2004,70.87,102.88,recruitment pulses,advance,nd,Eastern Siberia,altitude,1900-2000,advance,47
+"Frost & Epstein, 2014",2014,68.93,161.36,remote sensing,retreat,nd,Eastern Siberia,latitude,1965-2010,retreat,48
+"Frost & Epstein, 2014",2014,69.45,141.65,remote sensing,infilling,nd,Eastern Siberia,latitude,1966-2010,infilling,49
+"Frost & Epstein, 2014",2014,69.61,86.53,remote sensing,infilling,nd,Western Siberia,latitude,1966-2009,infilling,50
+"Frost & Epstein, 2014",2014,72.16,102.68,remote sensing,infilling,nd,Eastern Siberia,latitude,1966-2009,infilling,51
+"Frost & Epstein, 2014",2014,72.48,105.2,remote sensing,infilling,nd,Eastern Siberia,latitude,1965-2009,infilling,52
+Dial et al.,2024,67.4718,-162.2254,"Tree cover, remote sensing",advance,0.62,Alaska,altitude,1970-2030,advance,19
+Dial et al.,2024,68.0099,-146.9888,"Tree cover, remote sensing",advance,0.66,Alaska,altitude,1970-2014,advance,29
+"Normark, 2012",2012,69.0375,19.173,repeat photography,advance,0.7,Fennoscandia,altitude,1913-2011,advance,102
+Dial et al.,2024,67.5065,-161.0653,"Tree cover, remote sensing",advance,0.76,Alaska,altitude,1970-2025,advance,22
+"Gervais & MacDonald, 2000",2000,68.413,35.283,age structure,infilling,nd,Kola Peninsula,latitude,1900-2000,infilling,57
+Goodwin & Brown,2023,66.37,-136.73,"Age structure, seed production",stationary,nd,Western Canada,latitude,2000-2020,stationary,58
+"Hantemirov, Surkov, & Gorlanova, 2008",2008,67.5,70.6,age structure,infilling,0,Western Siberia,latitude,1880-2004,infilling,59
+Dial et al.,2024,67.5837,-159.7732,"Tree cover, remote sensing",advance,0.9,Alaska,altitude,1970-2022,advance,23
+Dial et al.,2024,67.37,-160.4205,"Tree cover, remote sensing",advance,1.12,Alaska,altitude,1970-2023,advance,15
+Dial et al.,2024,67.4906,-158.0309,"Tree cover, remote sensing",advance,1.56,Alaska,altitude,1970-2021,advance,21
+Dial et al.,2024,67.4744,-156.8412,"Tree cover, remote sensing",advance,1.65,Alaska,altitude,1970-2020,advance,20
+"Holtmeier, 2005",2005,68.167,24,repeat photography,stationary,0,Fennoscandia,altitude,1970-1997,stationary,64
+"Holtmeier, 2005",2005,68.5,26.25,repeat photography,infilling,0,Fennoscandia,altitude,1969-1998,infilling,65
+"Holtmeier, 2005",2005,68.5,26.25,repeat photography,stationary,0,Fennoscandia,altitude,1976-1997,stationary,66
+"Juntunen, Neuvonen, Norokorpi, & Tasanen, 2002",2002,68.5,27,monitoring of stand structure,infilling,nd,Fennoscandia,latitude,1983-1999,infilling,67
+"Hofgaard et al., 2013",2013,69.8706,24.8641,mapped tree distribution,advance,156,Fennoscandia,latitude,1914-2009,advance,60
+"Hofgaard et al., 2013",2013,69.8706,24.8641,mapped tree distribution,advance,71,Fennoscandia,latitude,1914-2009,advance,61
+"Kravtsova & Loshkareva, 2009; 2010",2009,68.721,34.401,remote sensing,"advance, infilling",nd,Kola Peninsula,latitude,1984-2004,advance,70
+"Kravtsova & Loshkareva, 2009; 2010",2009,68.758,34.13,remote sensing,"advance, infilling",nd,Kola Peninsula,latitude,1984-2004,advance,71
+"Kravtsova & Loshkareva, 2009; 2010",2009,68.93,34.682,remote sensing,"advance, infilling",nd,Kola Peninsula,latitude,1984-2004,advance,72
+"Kravtsova & Loshkareva, 2009; 2010",2009,69,34,remote sensing,stationary,nd,Kola Peninsula,latitude,1961-1984,stationary,73
+"Kravtsova & Loshkareva, 2010",2010,68.734,34.249,"remote sensing, ground data","advance, infilling",nd,Kola Peninsula,latitude,1986-2005,advance,74
+"Kullman & Engelmark, 1991; 1997",1991,68.08,21.25,"age structure, location of individual trees","stationary, infilling",0,Fennoscandia,latitude,1655-1985,stationary,75
+"Kullman, 1991",1991,67.847,20.368,"age structure, ring width","retreat, infilling",nd,Fennoscandia,latitude,1750-1989,retreat,79
+"Kullman, 1992",1992,68.141,21.869,age structure,infilling,nd,Fennoscandia,latitude,1460-1990,infilling,80
+Lantz et al.,2019,68.836,-132.751,"Tree cover, remote sensing",infilling,nd,Western Canada,latitude,1980-2015,infilling,81
+Lantz et al.,2019,68.889,-132.394,"Tree cover, remote sensing",infilling,nd,Western Canada,latitude,1980-2015,infilling,82
+Lantz et al.,2019,69.005,-132.129,"Tree cover, remote sensing",infilling,nd,Western Canada,latitude,1980-2015,infilling,83
+Lantz et al.,2019,69.068,-132.307,"Tree cover, remote sensing",stationary,nd,Western Canada,latitude,1980-2015,stationary,84
+"Hofgaard et al., 2013",2013,69.8706,24.8641,mapped tree distribution,advance,10,Fennoscandia,latitude,1925-2009,advance,62
+"Hofgaard et al., 2013",2013,69.8706,24.8641,mapped tree distribution,advance,340,Fennoscandia,latitude,1949-2009,advance,63
+"MacDonald, Szeicz, Claricoates, & Dale, 1998",1998,62.2,-98.8,"maps, historical notes, growth pattern",stationary,0,Central Canada,latitude,1880-2000,stationary,87
+"Mamet & Kershaw, 2012",2012,58.619,-93.808,age structure,advance,nd,Central Canada,latitude,1856-2008,advance,88
+"Mamet & Kershaw, 2012",2012,58.621,-93.808,age structure,advance,nd,Central Canada,latitude,1919-2008,advance,89
+"Mamet & Kershaw, 2012",2012,58.72,-93.846,age structure,advance,nd,Central Canada,latitude,1735-2008,advance,90
+"Mamet & Kershaw, 2012",2012,58.72,-93.845,age structure,advance,nd,Central Canada,latitude,1833-2008,advance,91
+"Mamet & Kershaw, 2012",2012,58.728,-93.822,age structure,advance,nd,Central Canada,latitude,1850-2008,advance,92
+"Mamet & Kershaw, 2012",2012,58.729,-93.821,age structure,advance,nd,Central Canada,latitude,1578-2008,advance,93
+"Masek, 2001",2001,56,-76,remote sensing - NDVI,stationary,0,Eastern Canada,latitude,1970s-1990,stationary,94
+"Masek, 2001",2001,63,-111,remote sensing - NDVI,stationary,0,Central Canada,latitude,1970s-1990,stationary,95
+"Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,68.863,19.614,"age structure, diameter growth, height growth",stationary,nd,Fennoscandia,altitude,1935-2000,stationary,96
+"Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.212,17.355,"age structure, diameter growth, height growth",stationary,nd,Fennoscandia,altitude,1895-2005,stationary,97
+"Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.658,30.25,"age structure, diameter growth, height growth",advance,nd,Fennoscandia,altitude,1930-2005,advance,98
+"Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.961,25.146,"age structure, diameter growth, height growth",advance,nd,Fennoscandia,altitude,1955-2000,advance,99
+"Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,70.289,25.576,"age structure, diameter growth, height growth",stationary,nd,Fennoscandia,altitude,1780-2005,stationary,100
+"Mazepa & Devi, 2007",2007,66.817,65.533,stand structure,infilling,nd,Western Siberia,altitude,1900-2000,infilling,101
+"Kharuk, Ranson, Im, & Naurzbaev, 2006",2006,72.35,101.675,"remote sensing, radial growth",advance,6.5,Eastern Siberia,latitude,1973-2000,advance,68
+"Lavoie & Payette, 1994",1994,57.78,-76.3,"tree location, growth form, age structure",advance,36.4,Eastern Canada,latitude,1880-1990,advance,85
+"Payette & Filion, 1985",1985,56.306,-76.532,location and age,stationary,0,Eastern Canada,latitude,1880-1980,stationary,104
+"Payette, 2007",2007,56.28,-63.55,stand structure and age,stationary,nd,Eastern Canada,altitude,1940-1990,stationary,105
+"Payette, 2007",2007,56.35,-64.57,stand structure and age,stationary,nd,Eastern Canada,altitude,1940-1990,stationary,106
+"Payette, 2007",2007,57.37,-62.87,stand structure and age,advance,nd,Eastern Canada,altitude,1940-1990,advance,107
+"Payette, 2007",2007,57.45,-65.2,stand structure and age,stationary,nd,Eastern Canada,altitude,1940-1990,stationary,108
+"Payette, 2007",2007,57.85,-65.88,stand structure and age,stationary,nd,Eastern Canada,altitude,1940-1990,stationary,109
+"Payette, 2007",2007,58.2,-62.63,stand structure and age,advance,nd,Eastern Canada,altitude,1940-1990,advance,110
+"Scott, Hansell, & Fayle, 1987",1987,58.725,-94.133,"air photos, age structure","advance, infilling",nd,Central Canada,latitude,1785-1970,advance,111
+Shevtsova et al.,2020,65.9326,166.3624,remote sensing,infilling,nd,Eastern Siberia,latitude,2000-2017,infilling,112
+Shevtsova et al.,2020,66.9773,163.3969,remote sensing,infilling,nd,Eastern Siberia,latitude,2000-2017,infilling,113
+Shevtsova et al.,2020,67.3573,168.2338,remote sensing,infilling,nd,Eastern Siberia,latitude,2000-2017,infilling,114
+Shevtsova et al.,2021,67.8098,168.663,remote sensing,stationary,nd,Eastern Siberia,altitude,2000-2018,stationary,115
+"Lloyd, Rupp, Fastie, & Starfield, 2002",2002,64.717,-163.967,age structure,advance,83.3,Alaska,latitude,1880-2000,advance,86
+"Shiyatov et al., 2007",2007,66.817,65.533,mapping,advance,3.2,Western Siberia,latitude,1910-2000,advance,116
+"Stöcklin & Körner, 1999",1999,68.343,18.789,"age structure, size structure","stationary, retreat",nd,Fennoscandia,latitude,1900-1996,stationary,118
+"Suarez, Binkley, Kaye, & Stottlemyer, 1999",1999,67.467,-162.233,age structure,advance,0.45,Alaska,latitude,1800-2000,advance,119
+"Terskaia, Dial & Sullivan",2020,67.5,-162.2,"Tree cover, remote sensing",advance,nd,Alaska,altitude,1952-2015,advance,120
+Timoney,2023,63.8366,-110.4148,Percent cover,"stationary, infilling",nd,Central Canada,latitude,1955-2022,stationary,121
+Timoney et al.,2019,61.25,-102,"Tree cover, remote sensing",retreat,nd,Central Canada,latitude,1980-2015,retreat,122
+Travers-Smith & Lantz,2020,68.9,-133.355,"Tree cover, remote sensing",stationary,0,Western Canada,latitude,1972-2004,stationary,123
+Travers-Smith et al.,2026,61.6256,-105.9999,"Land cover, remote sensing",infilling,nd,Central Canada,latitude,"1930-2020, 1970-2023",infilling,124
+Travers-Smith et al.,2026,62.8084,-108.5688,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2022",stationary,125
+Travers-Smith et al.,2026,63.3603,-113.0992,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2021",stationary,126
+Travers-Smith et al.,2026,66.7921,-116.47,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2020",stationary,127
+"Tyukavina, 2011",2011,72.5,101.8,remote sensing,"advance, infilling",nd,Eastern Siberia,latitude,1973-2002,advance,128
+"Walker et al., 2012",2012,69.153,-131.446,recruitment,stationary,0,Western Canada,latitude,1990-2008,stationary,129
+"Walker et al., 2012",2012,69.38,-132.972,recruitment,stationary,0,Western Canada,latitude,1990-2008,stationary,130
+"Walker, Henry, McLeod, & Hofgaard, 2012",2012,68.285,-133.254,recruitment,stationary,0,Western Canada,latitude,1990-2008,stationary,131

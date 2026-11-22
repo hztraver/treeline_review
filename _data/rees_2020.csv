@@ -1,0 +1,154 @@
+Study site,Author,Year,Latitude (N),Longitude (E),"Elevation, m a.s.l.",Zone,Tree species,Parameter,Period,Context,Behaviour,"Recorded change, m","Advance rate, m/year",Region
+Kanentiavr,"Aune et al., 2011",2011,68.844,34.743,245,"TL, T",Betula pubescens,age structure,1875-2005,latitude,"stationary, retreat",0,0,Kola Peninsula
+"Dividalen, NO","Aune et al., 2011",2011,68.85,19.7,625,"TL, T",Betula pubescens,age structure,1895-2005,altitude,stationary,nd,nd,Fennoscandia
+"Olderfjord, NO","Aune et al., 2011",2011,70.45,24.783,310,"TL, T",Betula pubescens,age structure,1925-2005,altitude,stationary,nd,nd,Fennoscandia
+"Porsangmoen, NO","Aune et al., 2011",2011,69.926,25.228,350,"TL, T",Betula pubescens,age structure,1925-2005,altitude,stationary,nd,nd,Fennoscandia
+Khibiny-Tuliok,"Aune et al., 2011; Mathisen et al., 2014",2014,67.705,33.783,495–575,"TL, T",Betula pubescens,age structure; remote sensing,1958-2006,altitude,advance,29,0.6,Kola Peninsula
+"Ånderdalen, NO","Aune, Hofgaard, & Söderström, 2011",2011,69.198,17.331,310,"TL, T",Betula pubescens,age structure,1890-2005,altitude,advance,nd,nd,Fennoscandia
+Ary-Mas,"Budarina et al., 2011; Glukhova et al., 2011",2011,72.492,101.628,18–65,"FTE, F",Larix gmelinii,age structure,1765-2010,latitude,advance,nd,nd,Eastern Siberia
+Omon-Yuriakh,"Budarina, Golubeva, & Silenchuk, 2011; Glukhova, Golubeva, & Kolupanov, 2011",2011,69.407,91.04,230–530,"FTE, F",Larix gmelinii,age structure,1992-2010,altitude,advance,nd,nd,Western Siberia
+"Eastern Hudson Bay, Northern Quebec and Nunavut","Caccianiga & Payette, 2006",2006,56.23,-76.75,5-74,TL,Picea glauca,"tree location, growth and age",1860s-2000,latitude,advance,nd,nd,Eastern Canada
+"Eastern Hudson Bay, Northern Quebec and Nunavut","Caccianiga & Payette, 2006",2006,56.23,-76.75,12,TL,Picea mariana,"tree location, growth form, age structure",1860s-2000,latitude,stationary,nd,nd,Eastern Canada
+"Joatka, NO","Dalen & Hofgaard, 2005",2005,69.743,23.883,450,TL,Betula pubescens,age structure; height growth,1940-1990,altitude,retreat,nd,nd,Fennoscandia
+"Abisko, SE","Dalen & Hofgaard, 2005",2005,68.311,18.883,750,TL,Betula pubescens,"age structure, height growth",1960-1990,altitude,stationary,nd,nd,Fennoscandia
+"Kluane Range, South-facing 1","Danby & Hik, 2007",2007,61.483,-139.447,1308,F,Picea glauca,"age structure, stem density",1799-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, South-facing 1","Danby & Hik, 2007",2007,61.483,-139.45,1383,FTE,Picea glauca,"age structure, stem density",1895-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, South-facing 2","Danby & Hik, 2007",2007,61.374,-139.34,1315,F,Picea glauca,"age structure, stem density",1541-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, South-facing 2","Danby & Hik, 2007",2007,61.377,-139.346,1404,FTE,Picea glauca,"age structure, stem density",1747-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, South-facing 3","Danby & Hik, 2007",2007,61.322,-139.241,1222,F,Picea glauca,"age structure, stem density",1922-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, South-facing 3","Danby & Hik, 2007",2007,61.325,-139.248,1256,FTE,Picea glauca,"age structure, stem density",1854-2000,altitude,advance,65–85,0.8,Western Canada
+"Kluane Range, North-facing 1","Danby & Hik, 2007",2007,61.47,-139.446,1062,F,Picea glauca,"age structure, stem density",1793-2000,altitude,infilling,0,0,Western Canada
+"Kluane Range, North-facing 1","Danby & Hik, 2007",2007,61.469,-139.445,1109,FTE,Picea glauca,"age structure, stem density",1826-2000,altitude,infilling,0,0,Western Canada
+"Kluane Range, North-facing 2","Danby & Hik, 2007",2007,61.363,-139.361,1229,F,Picea glauca,"age structure, stem density",1711-2000,altitude,infilling,0,0,Western Canada
+"Kluane Range, North-facing 2","Danby & Hik, 2007",2007,61.362,-139.357,1264,FTE,Picea glauca,"age structure, stem density",1657-2000,altitude,infilling,0,0,Western Canada
+"Kluane Range, North-facing 3","Danby & Hik, 2007",2007,61.434,-139.511,1216,F,Picea glauca,"age structure, stem density",1699-2000,altitude,infilling,0,0,Western Canada
+"Kluane Range, North-facing 3","Danby & Hik, 2007",2007,61.433,-139.51,1246,FTE,Picea glauca,"age structure, stem density",1630-2000,altitude,infilling,0,0,Western Canada
+Kenai Peninsula,"Dial et al., 2007",2007,60.4,-150.2675,321–1100,FL,Picea glauca,air photos & DEMs,1951-1996,altitude,advance,6,0.1,Alaska
+Kenai Peninsula,"Dial, Berg, Timm, McMahon, & Geck, 2007",2007,60.4,-150.2675,321–1100,TL,Picea glauca,air photos & DEMs,1951-1996,altitude,advance,49,1.1,Alaska
+"Nunavik, Quebec","Dufour-Tremblay et al., 2012",2012,58.707,-65.991,65,TL,Picea mariana,age structure,1950s-2010,altitude,stationary,0,0,Eastern Canada
+"Nunavik, Quebec","Dufour-Tremblay et al., 2012",2012,58.707,-65.991,65,TL,Larix laricina,age structure,1950s-2010,altitude,advance,nd,nd,Eastern Canada
+"Torneträsk region, SE","Emanuelsson, 1987",1987,68.354,18.816,400–700,FTE,Betula pubescens,review of historical documents,1900-1980,altitude,advance,nd,nd,Fennoscandia
+Anabarskoe,"Esper & Schweingruber, 2004",2004,70.87,102.88,220,TL,Larix sp.,recruitment pulses,1900-2000,altitude,advance,nd,nd,Eastern Siberia
+"N-Ural 1, Russia","Esper & Schweingruber, 2004",2004,61.43,59.72,920–950,TL,Pinus sibirica,recruitment pulses,1900-2000,latitude,advance,nd,nd,South Eurasia
+"N-Ural 2, Russia","Esper & Schweingruber, 2004",2004,61.82,59.37,730–800,TL,Pinus sibirica,recruitment pulses,1900-2000,latitude,advance,nd,nd,South Eurasia
+More Ju,"Esper & Schweingruber, 2004",2004,67.82,60.02,25–50,TL,Picea obovata,recruitment pulses,1900-2000,latitude,advance,nd,nd,Western Siberia
+Adzva,"Esper & Schweingruber, 2004",2004,67.13,60,60–90,TL,Picea obovata,recruitment pulses,1900-2000,latitude,advance,nd,nd,Western Siberia
+W Norilsk,"Esper & Schweingruber, 2004",2004,69.02,83.67,30,TL,Larix sp.,recruitment pulses,1900-2000,latitude,advance,nd,nd,Western Siberia
+Putorana,"Esper & Schweingruber, 2004",2004,70.52,92.95,350,TL,Larix sp.,recruitment pulses,1900-2000,altitude,advance,nd,nd,Western Siberia
+Bojarska,"Esper & Schweingruber, 2004",2004,69.95,97.62,590,TL,Larix sp.,recruitment pulses,1900-2000,altitude,advance,nd,nd,Western Siberia
+Hatanga,"Frost & Epstein, 2014",2014,72.16,102.68,15,FTE,Larix sp.,remote sensing,1966-2009,latitude,infilling,nd,nd,Eastern Siberia
+Lukunsky,"Frost & Epstein, 2014",2014,72.48,105.2,30,FTE,Larix sp.,remote sensing,1965-2009,latitude,infilling,nd,nd,Eastern Siberia
+Uyandi,"Frost & Epstein, 2014",2014,69.45,141.65,300,FTE,Larix sp.,remote sensing,1966-2010,latitude,infilling,nd,nd,Eastern Siberia
+Kolyma,"Frost & Epstein, 2014",2014,68.93,161.36,10,FTE,Larix sp.,remote sensing,1965-2010,latitude,retreat,nd,nd,Eastern Siberia
+Dudinka,"Frost & Epstein, 2014",2014,69.61,86.53,50,FTE,Larix sp.,remote sensing,1966-2009,latitude,infilling,nd,nd,Western Siberia
+N Quebec,"Gamache & Payette, 2005",2005,55.55,-76.51,325,TL,P.mariana,tree location and age,1962-1999,altitude,advance,1.7,0.05,Eastern Canada
+N Quebec,"Gamache & Payette, 2005",2005,56.22,-75.44,292,TL,P.mariana,tree location and age,1916-1999,altitude,advance,6.9,0.1,Eastern Canada
+N Quebec,"Gamache & Payette, 2005",2005,57.12,-75.58,232,TL,P.mariana,tree location and age,1927-1999,altitude,advance,5.2,0.08,Eastern Canada
+N Quebec,"Gamache & Payette, 2005",2005,58.06,-75.49,210,TL,P.mariana,tree location and age,1984-1999,altitude,advance,0.2,0.02,Eastern Canada
+North-Central Kola Peninsula,"Gervais & MacDonald, 2000",2000,68.413,35.283,150–300,FTE,Pinus sylvestris,age structure,1900-2000,latitude,infilling,nd,nd,Kola Peninsula
+Yamal Peninsula,"Hantemirov, Surkov, & Gorlanova, 2008",2008,67.5,70.6,30,FTE,Larix sibirica,age structure,1880-2004,latitude,infilling,nd,0,Western Siberia
+"Finnmark, NO","Hofgaard et al., 2013",2013,69.8706,24.8641,< 100,TL,Pinus sylvestris,mapped tree distribution,1925-2009,latitude,advance,806,10,Fennoscandia
+"Finnmark, NO","Hofgaard et al., 2013",2013,69.8706,24.8641,< 100,FL,Betula pubecens,mapped tree distribution,1914-2009,latitude,advance,14815,156,Fennoscandia
+"Finnmark, NO","Hofgaard et al., 2013",2013,69.8706,24.8641,< 100,TL,Betula pubecens,mapped tree distribution,1949-2009,latitude,advance,20398,340,Fennoscandia
+"Finnmark, NO","Hofgaard et al., 2013",2013,69.8706,24.8641,< 100,FL,Pinus sylvestris,mapped tree distribution,1914-2009,latitude,advance,6786,71,Fennoscandia
+"Ailakkavaara, FI","Holtmeier et al., 2003",2003,69,20.928,600–700,FTE,Betula pubescens,stand structure; vitality,1996-2002,altitude,stationary,nd,nd,Fennoscandia
+"Northern Utsjoki, FI","Holtmeier et al., 2003",2003,69.781,26.963,200–300,FTE,"Pinus sylvestris, Betula pubescens",stand structure; vitality,1996-2002,altitude,stationary,nd,nd,Fennoscandia
+"Kevo, FI","Holtmeier, 2005",2005,68.5,26.25,240,TL,Pinus sylvestris,repeat photography,1969-1998,altitude,infilling,0,0,Fennoscandia
+"Kevo, FI","Holtmeier, 2005",2005,68.5,26.25,350,TL,Betula pubescens,repeat photography,1976-1997,altitude,stationary,0,0,Fennoscandia
+"Pallastunturi, FI","Holtmeier, 2005",2005,68.167,24,500,TL,Picea abies,repeat photography,1970-1997,altitude,stationary,0,0,Fennoscandia
+"Pallastunturi, FI","Holtmeier, Broll, Müterthies, & Anschlag, 2003",2003,68.167,24,500–700,FTE,"Picea abies, Pinus sylvestris, Betula pubescens",stand structure; vitality,1996-2002,altitude,stationary,nd,nd,Fennoscandia
+Northern Finland,"Juntunen, Neuvonen, Norokorpi, & Tasanen, 2002",2002,68.5,27,190–500,F,"Picea abies, Pinus sylvestris",monitoring of stand structure,1983-1999,latitude,infilling,nd,nd,Fennoscandia
+,"Kapralov et al., 2006",2006,59.583,59.166,900–1000,FTE,Pinus sibirica,"photographs, maps, stand structure data",1956-2005,altitude,"advance, stationary abundance",110,2.2,South Eurasia
+,"Kapralov et al., 2006",2006,59.583,59.166,900–1000,FTE,Picea obovata,"photographs, maps, stand structure data",1956-2005,altitude,"advance, decreased abundance",80,1.6,South Eurasia
+,"Kapralov et al., 2006",2006,59.583,59.166,900–1000,FTE,Larix sibirica,"photographs, maps, stand structure data",1956-2005,altitude,"advance, decreased abundance",110,2.2,South Eurasia
+"Tylaisko-Konzhakovsko-Serebryanskii Massif, Russia","Kapralov et al., 2006",2006,59.583,59.166,900–1000,FTE,Betula tortuosa,"photographs, maps, stand structure data",1956-2005,altitude,"advance, infilling",120,2.4,South Eurasia
+Ary-Mas,"Kharuk, Ranson, Im, & Naurzbaev, 2006",2006,72.35,101.675,80,FTE,Larix gmelinii,"remote sensing, radial growth",1973-2000,latitude,advance,nd,6.5,Eastern Siberia
+Putorana Mountains,"Kirdyanov et al., 2012",2012,70.25,92.75,390,TL,Larix gmillinii,age structure,1900-2000,altitude,advance,30–50,0.4,Western Siberia
+Kanentiavr,"Kravtsova & Loshkareva, 2009; 2010",2009,69,34,200–290,"F, FTE, T",Betula pubescens,remote sensing,1961-1984,latitude,stationary,nd,nd,Kola Peninsula
+Kanentiavr,"Kravtsova & Loshkareva, 2009; 2010",2009,68.758,34.13,260–290,F,Betula pubescens,remote sensing,1984-2004,latitude,"advance, infilling",nd,nd,Kola Peninsula
+Kanentiavr,"Kravtsova & Loshkareva, 2009; 2010",2009,68.721,34.401,220–280,FTE,Betula pubescens,remote sensing,1984-2004,latitude,"advance, infilling",nd,nd,Kola Peninsula
+Kanentiavr,"Kravtsova & Loshkareva, 2009; 2010",2009,68.93,34.682,200,T,Betula pubescens,remote sensing,1984-2004,latitude,"advance, infilling",nd,nd,Kola Peninsula
+Kanentiavr,"Kravtsova & Loshkareva, 2010",2010,68.734,34.249,200–350,"F, FTE, T",Betula pubescens,"remote sensing, ground data",1986-2005,latitude,"advance, infilling",nd,nd,Kola Peninsula
+"Mt. Vittangivaara, SE","Kullman & Engelmark, 1991",1991,68.067,20.65,540,FL,Picea abies,age structure,1650-1980,altitude,stationary,nd,nd,Fennoscandia
+Northern Sweden,"Kullman & Engelmark, 1991; 1997",1991,68.08,21.25,315–540,FL,Picea abies,"age structure, location of individual trees",1655-1985,latitude,"stationary, infilling",0,0,Fennoscandia
+Central Swedish Scandes,"Kullman & Öberg, 2009",2009,62.727,13.09,850–1000,TL,Betula pubescens,monitoring,1915-2007,altitude,advance,70–90,0.74,South Eurasia
+,"Kullman & Öberg, 2009",2009,62.727,13.09,850–1000,TL,Picea abies,monitoring,1915-2007,altitude,advance,70–90,0.98,South Eurasia
+,"Kullman & Öberg, 2009",2009,62.727,13.09,850–1000,TL,Pinus sylvestris,monitoring,1915-2007,altitude,advance,70–90,0.81,South Eurasia
+"Kiruna, SE","Kullman, 1991",1991,67.847,20.368,410,F,Picea abies,"age structure, ring width",1750-1989,latitude,"retreat, infilling",nd,nd,Fennoscandia
+"Mt. Kuormakka, SE","Kullman, 1992",1992,68.141,21.869,425–450,FL,Pinus sylvestris,age structure,1460-1990,latitude,infilling,nd,nd,Fennoscandia
+"Riviere Boniface, Québec","Lavoie & Payette, 1994",1994,57.78,-76.3,120–145,FL,Picea mariana,"tree location, growth form, age structure",1880-1990,latitude,advance,4000,36.4,Eastern Canada
+"White Mountains (Eagle Summit, Nome Creek, Twelvemile Summit)","Lloyd, 2005; Lloyd & Fastie, 2003",2003,65.4,-147.1,880–945,FTE,Picea glauca,age structure,1880-2000,altitude,advance,30,0.25,Alaska
+Alaska Range (Canyon Creek),"Lloyd, 2005; Lloyd & Fastie, 2003",2003,63.61,-148.68,875,FTE,Picea glauca,age structure,1880-2000,altitude,advance,20,0.17,Alaska
+Alaska Range (Monahan Flats),"Lloyd, 2005; Lloyd & Fastie, 2003",2003,63.58,-149.19,885,FTE,Picea glauca,age structure,1880-2000,altitude,advance,29,0.24,Alaska
+Alaska Range (Wrangell View),"Lloyd, 2005; Lloyd & Fastie, 2003",2003,63.63,-147.13,895,FTE,Picea glauca,age structure,1880-2000,altitude,advance,14,0.12,Alaska
+Seward Peninsula (Fox River),"Lloyd, 2005; Lloyd et al., 2002",2002,64.73,-163.88,100,FTE,Picea glauca,age structure,1880-2000,altitude,advance,122,1,Alaska
+Seward Peninsula (Bear Creek),"Lloyd, 2005; Lloyd et al., 2002",2002,64.87,-163.75,45,FTE,Picea glauca,age structure,1740-2000,altitude,stationary,0,0,Alaska
+Noatak National Preserve,"Lloyd, 2005; Suarez et al., 1999",1999,67.467,-162.233,160,FTE,Picea glauca,age structure,1800-2000,altitude,stationary,0,0,Alaska
+Seward Peninsula,"Lloyd, Rupp, Fastie, & Starfield, 2002",2002,64.717,-163.967,61–168,FTE,Picea glauca,age structure,1880-2000,latitude,advance,10000,83.3,Alaska
+Kazan River,"MacDonald, Szeicz, Claricoates, & Dale, 1998",1998,62.2,-98.8,230–280,"TL, FL","Picea glauca, P. mariana","maps, historical notes, growth pattern",1880-2000,latitude,stationary,0,0,Central Canada
+"Western Mackenzie Mtns, NWT","Mamet & Kershaw, 2012",2012,63.2,-130,1347–1449,FTE,"Abies lasciocarpa, Picea glauca",age structure,1719-2009,altitude,stationary,0,0,Western Canada
+"RID, Churchill","Mamet & Kershaw, 2012",2012,58.72,-93.846,19,F,Picea glauca,age structure,1735-2008,latitude,advance,nd,nd,Central Canada
+"RID, Churchill","Mamet & Kershaw, 2012",2012,58.72,-93.845,23,FTE,Picea glauca,age structure,1833-2008,latitude,advance,nd,nd,Central Canada
+"ROK, Churchill","Mamet & Kershaw, 2012",2012,58.729,-93.821,16,F,Picea glauca,age structure,1578-2008,latitude,advance,nd,nd,Central Canada
+"ROK, Churchill","Mamet & Kershaw, 2012",2012,58.728,-93.822,16,FTE,Picea glauca,age structure,1850-2008,latitude,advance,nd,nd,Central Canada
+"BLK, Churchill","Mamet & Kershaw, 2012",2012,58.619,-93.808,34,F,"Picea glauca, Picea mariana, Larix laricina",age structure,1856-2008,latitude,advance,nd,nd,Central Canada
+"BLK, Churchill","Mamet & Kershaw, 2012",2012,58.621,-93.808,31,FTE,"Picea glauca, Picea mariana, Larix laricina",age structure,1919-2008,latitude,advance,nd,nd,Central Canada
+"Great Slave Lake, NWT","Masek, 2001",2001,63,-111,200–400,FTE,Picea mariana,remote sensing - NDVI,1970s-1990,latitude,stationary,0,0,Central Canada
+"Richmond Gulf, QC","Masek, 2001",2001,56,-76,0–300,FTE,"Picea glauca, P. mariana",remote sensing - NDVI,1970s-1990,latitude,stationary,0,0,Eastern Canada
+"Ånderdalen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.212,17.355,256,TL,Pinus sylvestris,"age structure, diameter growth, height growth",1895-2005,altitude,stationary,nd,nd,Fennoscandia
+"Ånderdalen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.228,17.337,291,T,Pinus sylvestris,"age structure, diameter growth, height growth",1965-2000,altitude,stationary,nd,nd,Fennoscandia
+"Dividalen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,68.859,19.604,366,F,Pinus sylvestris,"age structure, diameter growth, height growth",1785-2000,altitude,stationary,nd,nd,Fennoscandia
+"Dividalen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,68.863,19.614,552,TL,Pinus sylvestris,"age structure, diameter growth, height growth",1935-2000,altitude,stationary,nd,nd,Fennoscandia
+"Dividalen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,68.867,19.61,569,T,Pinus sylvestris,"age structure, diameter growth, height growth",1930-2000,altitude,stationary,nd,nd,Fennoscandia
+"Børselv, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,70.297,25.549,40,F,Pinus sylvestris,"age structure, diameter growth, height growth",1840-2005,altitude,advance,nd,nd,Fennoscandia
+"Børselv, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,70.289,25.576,142,TL,Pinus sylvestris,"age structure, diameter growth, height growth",1780-2005,altitude,stationary,nd,nd,Fennoscandia
+"Porsangmoen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.953,25.158,110,F,Pinus sylvestris,"age structure, diameter growth, height growth",1815-2005,altitude,advance,nd,nd,Fennoscandia
+"Porsangmoen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.961,25.146,217,TL,Pinus sylvestris,"age structure, diameter growth, height growth",1955-2000,altitude,advance,nd,nd,Fennoscandia
+"Porsangmoen, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.967,25.147,266,T,Pinus sylvestris,"age structure, diameter growth, height growth",1950-1995,altitude,stationary,nd,nd,Fennoscandia
+"Jarfjord, NO","Mathisen & Hofgaard, 2011; Mathisen et al.  2013",2013,69.658,30.25,76,TL,Pinus sylvestris,"age structure, diameter growth, height growth",1930-2005,altitude,advance,nd,nd,Fennoscandia
+"Ånderdalen, NO","Mathisen & Hofgaard, 2011; Mathisen, Hofgaard, & Söderström, 2013",2013,69.208,17.349,118,F,Pinus sylvestris,"age structure, diameter growth, height growth",1815-2005,altitude,stationary,nd,nd,Fennoscandia
+Khibiny-Yumechorr,"Mathisen, Mikheeva, Tutubalina, Aune, & Hofgaard, 2014",2014,67.707,33.246,428–445,"TL, T",Pinus sylvestris,age structure; remote sensing,1958-2008,altitude,advance,6786,71,Kola Peninsula
+Engayou-Kerdomanshor,"Mazepa & Devi, 2007",2007,66.817,65.533,310,TL,Larix sibirica,stand structure,1900-2000,altitude,infilling,nd,nd,Western Siberia
+NW Norway,"Normark, 2012",2012,69.0375,19.173,450–480,FL,Betula pubescens,repeat photography,1913-2011,altitude,"advance, infilling",26,0.3,Fennoscandia
+NW Norway,"Normark, 2012",2012,69.0375,19.173,435–510,TL,Betula pubescens,repeat photography,1913-2011,altitude,advance,74,0.7,Fennoscandia
+East coast of Hudson Bay,"Payette & Filion, 1985",1985,56.147,-76.567,10-60,TL,Picea glauca,location and age,1880-1980,altitude,advance,10–30,0.2,Eastern Canada
+East coast of Hudson Bay,"Payette & Filion, 1985",1985,56.306,-76.532,10-60,TL,Picea glauca,location and age,1880-1980,latitude,stationary,0,0,Eastern Canada
+Northern Labrador (site 1),"Payette, 2007",2007,57.92,-62.63,175–300,FTE,Picea glauca,stand structure and age,1940-1990,altitude,advance,nd,nd,Eastern Canada
+Northern Labrador (site 2),"Payette, 2007",2007,57.37,-62.87,300,TL,Picea glauca,stand structure and age,1940-1990,altitude,advance,nd,nd,Eastern Canada
+Northern Labrador (site 7),"Payette, 2007",2007,58.2,-62.63,16,TL,Picea glauca,stand structure and age,1940-1990,altitude,advance,nd,nd,Eastern Canada
+North-eastern Québec (site 3),"Payette, 2007",2007,56.28,-63.55,500,TL,"Picea mariana, Larix laricina",stand structure and age,1940-1990,altitude,stationary,nd,nd,Eastern Canada
+North-eastern Québec (site 4),"Payette, 2007",2007,56.35,-64.57,400,TL,"Picea mariana, Larix laricina",stand structure and age,1940-1990,altitude,stationary,nd,nd,Eastern Canada
+North-eastern Québec (site 5),"Payette, 2007",2007,57.45,-65.2,365–380,TL,"Picea mariana, Larix laricina",stand structure and age,1940-1990,altitude,stationary,nd,nd,Eastern Canada
+North-eastern Québec (site 6),"Payette, 2007",2007,57.85,-65.88,300,TL,"Picea mariana, Larix laricina",stand structure and age,1940-1990,altitude,stationary,nd,nd,Eastern Canada
+"Sørdalen, NO","Roush, 2005",2005,68.663,18.241,600,FTE,Betula pubescens,repeat photography,1930-2005,altitude,infilling,nd,nd,Fennoscandia
+Beech Bay; estuary of the Churchill River,"Scott, Hansell, & Fayle, 1987",1987,58.725,-94.133,10,FTE,Picea glauca,"air photos, age structure",1785-1970,latitude,"advance, infilling",nd,nd,Central Canada
+"Rai-Iz massif, Mt. Tchernaya, Mt.Malaya Tchernaya","Shiyatov et al., 2007",2007,66.817,65.533,230,FTE,Larix sibirica,mapping,1910-2000,latitude,advance,290,3.2,Western Siberia
+Polar Ural,"Shiyatov, 2003",2003,66.5,65.5,280,TL,Larix sibirica,photographs,"1910-2000,
+1962-2002",altitude,advance,20–40,0.3,Western Siberia
+"Rai-Iz massif, Mt. Tchernaya, Mt.Malaya Tchernaya, Mt.
+Slancevaya,","Shiyatov, Terent’ev, & Fomin, 2005; Shiyatov et al., 2007",2007,66.842,65.592,270–560,FTE,"Larix sibirica, Picea obovata","maps, morphology, age structure",1910-2000,altitude,advance,50,0.5,Western Siberia
+Kerdomanshor River,"Shiyatov, Terent’ev, Fomin, & Zimmermann, 2007; Vaganov & Shiyatov, 2005",2007,66.817,65.533,230,FTE,Larix sibirica,photographs,"1910-2000,
+1962-2004",altitude,advance,26,0.3,Western Siberia
+Mealy Mts,"Simms & Ward, 2013",2013,53.6,-58.83,ca. 800,FTE,"Picea mariana, Picea glauca, Abies balsamea, Larix laricina","NDVI, imagery change detection",1983-2008,altitude,stationary,0,0,Eastern Canada
+"Abisko, SE","Stöcklin & Körner, 1999",1999,68.343,18.789,388,TL,Pinus sylvestris,"age structure, size structure",1900-1996,latitude,"stationary, retreat",nd,nd,Fennoscandia
+Alaska Range,"Stueve, Isaacs, Tyrrell, & Densmore, 2011",2011,63.5,-150,1100,FTE,"Picea glauca, Picea mariana",remote sensing,1953-2005,altitude,"advance, infilling",150,2.9,Alaska
+Noatak National Preserve,"Suarez, Binkley, Kaye, & Stottlemyer, 1999",1999,67.467,-162.233,100–170,FTE,Picea glauca,age structure,1800-2000,latitude,advance,90,0.45,Alaska
+"Mackenzie Mtns, WR1","Szeicz & MacDonald, 1995",1995,64.98,-127.61,1010,FTE,Picea glauca,"age structure, stem density",1785-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, WR2","Szeicz & MacDonald, 1995",1995,64.979,-127.607,970,FTE,Picea glauca,"age structure, stem density",1784-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, SB1","Szeicz & MacDonald, 1995",1995,64.983,-127.564,880,FTE,"Picea glauca, Larix laricina","age structure, stem density",1567-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, SB2","Szeicz & MacDonald, 1995",1995,64.986,-127.558,955,FTE,Picea glauca,"age structure, stem density",1655-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, SB3","Szeicz & MacDonald, 1995",1995,64.983,-127.532,960,FTE,Picea glauca,"age structure, stem density",1800-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, SB4","Szeicz & MacDonald, 1995",1995,64.974,-127.523,825,FTE,Picea glauca,"age structure, stem density",1642-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, SB5","Szeicz & MacDonald, 1995",1995,64.985,-127.563,910,FTE,Picea glauca,"age structure, stem density",1715-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, LH1","Szeicz & MacDonald, 1995",1995,65,-127.544,980,FTE,Picea glauca,"age structure, stem density",1789-1990,altitude,infilling,0,0,Western Canada
+"Mackenzie Mtns, LH2","Szeicz & MacDonald, 1995",1995,64.996,-127.553,950,FTE,Picea glauca,"age structure, stem density",1756-1990,altitude,infilling,0,0,Western Canada
+Ary-Mas,"Tyukavina, 2011",2011,72.5,101.8,18–50,"FTE, F",Larix gmelinii,remote sensing,1973-2002,latitude,"advance, infilling",nd,nd,Eastern Siberia
+"Torneträsk area, SE","van Bogaert et al., 2011",2011,68.354,18.816,700,FL,Betula pubescens,repeat photography,1912-2009,altitude,advance,24,0.2,Fennoscandia
+Inuvik-Tuktoyaktuk,"Walker et al., 2012",2012,69.153,-131.446,8,FTE,Picea mariana,recruitment,1990-2008,latitude,stationary,0,0,Western Canada
+Tuktoyaktuk,"Walker et al., 2012",2012,69.38,-132.972,33,T,Picea mariana,recruitment,1990-2008,latitude,stationary,0,0,Western Canada
+Inuvik,"Walker, Henry, McLeod, & Hofgaard, 2012",2012,68.285,-133.254,7,F,Picea mariana,recruitment,1990-2008,latitude,stationary,0,0,Western Canada
+"Polar Ural, Site 3","Wilmking et al., 2012",2012,67.1,62.1,73,FTE,Picea obovata,age structure,1650-1980,altitude,stationary,nd,nd,Western Siberia
+"Polar Ural, Site 4","Wilmking et al., 2012",2012,67.4,62.3,85,FTE,Picea obovata,age structure,1650-1980,altitude,stationary,nd,nd,Western Siberia
+"Polar Ural, Site 1","Wilmking et al., 2012",2012,67,59.5,127,FTE,Picea obovata,age structure,"1700-1990,
+1982-2007",altitude,stationary,nd,nd,Western Siberia
+"Polar Ural, Site 2","Wilmking et al., 2012",2012,67.2,62.1,75,FTE,Picea obovata,age structure,1830-1990,altitude,stationary,nd,nd,Western Siberia
