@@ -6,7 +6,7 @@ library(stringr)
 library(forcats)
 library(ggsankey)
 library(paletteer)
-
+library(performance)
 
 #### MERGE ALL SITES FROM STUDIES PUBLISHED 1985-2026 #####
 
@@ -33,8 +33,7 @@ all$Behaviour2 = ifelse(grepl("advance", all$Behaviour), "advance",
 all$rowID = 1:nrow(all)
 
 ## Manually remove sites > 200 km below the CAVM forest-tundra boundary
-## (this would be less tedious if I could find a good polyline shapefile for CAVM boundary,
-##  instead of finagling with the polygon dataset in ArcGIS)
+## (this would be less tedious if I could find a good polyline shapefile for CAVM boundary)
 all = all[!all$rowID %in% c(6,7,8, 40, 41, 37, 2, 76, 77, 78),]
 
 #### SUMMARY STATISTICS FOR SITE BEHAVIOUR & TYPE ####
@@ -49,7 +48,7 @@ matches = c("remote sensing", "photographs", "photography", "mapped") # keywrods
 
 ## Calculate the study period length using the start and end years 
 ## classify remote sensing based studies using matched keywords 
-periods = all %>% select(Period, Parameter) %>%
+periods = all %>% select(Author, Year, Region, Period, Parameter, Behaviour2) %>%
   separate_rows(Period, sep = ",\\s*") %>%
   separate_wider_delim(., cols = Period, delim = "-", names = c("start", "end")) %>%
   mutate(duration = as.numeric(end) - as.numeric(start),
@@ -58,6 +57,35 @@ periods = all %>% select(Period, Parameter) %>%
 ## summarise study period length
 periods %>% group_by(type) %>% summarise(mean = mean(duration),
                                          se = sd(duration)/ sqrt(n()))
+
+## logistic regression between end of study year, study duration and probability of advance
+periods$response = ifelse(periods$Behaviour2 == "advance", 1, 0)
+periods$end = as.numeric(periods$end)
+
+ggplot(aes(x = as.factor(response), y = duration), data = periods)+
+  geom_boxplot()+
+  theme_classic()+
+  xlab("No Advance vs Advance")+
+  ylab("Study duration")+
+  theme(legend.text = element_text(size = 14),
+        axis.title = element_text(size = 14),
+        axis.text = element_text(size = 14))
+
+ggplot(aes(x = as.factor(response), y = end), data = periods)+
+  geom_boxplot()+
+  theme_classic()+
+  xlab("No Advance vs Advance")+
+  ylab("End Year")+
+  theme(legend.text = element_text(size = 14),
+        axis.title = element_text(size = 14),
+        axis.text = element_text(size = 14))
+  
+
+log_model = glm(response ~ duration + end, data = periods, family = binomial)
+
+summary(log_model)
+model_performance(log_model)
+check_model(log_model)
 
 #### PLOTS FOR SITE BEHAVIOUR & TYPE ####
 

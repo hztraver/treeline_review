@@ -11,27 +11,26 @@ Burger et al.,2025,67.9465,-149.7461,"Age structure, seedling density",advance,n
 "Dalen & Hofgaard, 2005",2005,69.743,23.883,age structure; height growth,retreat,nd,Fennoscandia,altitude,1940-1990,retreat,14
 "Gamache & Payette, 2005",2005,58.06,-75.49,tree location and age,advance,0.02,Eastern Canada,altitude,1984-1999,advance,56
 "Gamache & Payette, 2005",2005,55.55,-76.51,tree location and age,advance,0.05,Eastern Canada,altitude,1962-1999,advance,53
-Dial et al.,2024,68.0759,-148.4687,"Tree cover, remote sensing",stationary,0.06,Alaska,altitude,1970-2015,stationary,31
+Dial et al.,2024,68.0759,-148.4687,"Tree cover, remote sensing",stationary,0.06,Alaska,altitude,1970-2010,stationary,31
 "Gamache & Payette, 2005",2005,57.12,-75.58,tree location and age,advance,0.08,Eastern Canada,altitude,1927-1999,advance,55
 "Gamache & Payette, 2005",2005,56.22,-75.44,tree location and age,advance,0.1,Eastern Canada,altitude,1916-1999,advance,54
-Dial et al.,2024,68.6284,-142.4225,"Tree cover, remote sensing",stationary,0.15,Alaska,altitude,1970-2011,stationary,34
-Dial et al.,2024,68.0906,-161.7171,"Tree cover, remote sensing",stationary,0.16,Alaska,altitude,1970-2027,stationary,33
-Dial et al.,2024,67.3935,-161.3073,"Tree cover, remote sensing",advance,0.19,Alaska,altitude,1970-2026,advance,17
+Dial et al.,2024,68.6284,-142.4225,"Tree cover, remote sensing",stationary,0.15,Alaska,altitude,1970-2010,stationary,34
+Dial et al.,2024,68.0906,-161.7171,"Tree cover, remote sensing",stationary,0.16,Alaska,altitude,1970-2010,stationary,33
+Dial et al.,2024,67.3935,-161.3073,"Tree cover, remote sensing",advance,0.19,Alaska,altitude,1970-2010,advance,17
 "Payette & Filion, 1985",1985,56.147,-76.567,location and age,advance,0.2,Eastern Canada,altitude,1880-1980,advance,103
 Dial et al.,2024,68.6564,-141.0217,"Tree cover, remote sensing",stationary,0.21,Alaska,altitude,1970-2010,stationary,35
-Dial et al.,2024,67.4012,-161.8825,"Tree cover, remote sensing",stationary,0.24,Alaska,altitude,1970-2028,stationary,18
-Dial et al.,2024,68.0773,-162.3232,"Tree cover, remote sensing",advance,0.24,Alaska,altitude,1970-2031,advance,32
-Dial et al.,2024,67.3741,-160.6505,"Tree cover, remote sensing",advance,0.25,Alaska,altitude,1970-2024,advance,16
-Dial et al.,2024,67.8356,-151.5778,"Tree cover, remote sensing",advance,0.29,Alaska,altitude,1970-2017,advance,28
-Dial et al.,2024,68.7101,-144.8049,"Tree cover, remote sensing",advance,0.3,Alaska,altitude,1970-2012,advance,36
-"Shiyatov, 2003",2003,66.5,65.5,photographs,advance,0.3,Western Siberia,altitude,"1910-2000,
-1962-2002",advance,117
-Dial et al.,2024,67.6914,-161.951,"Tree cover, remote sensing",advance,0.37,Alaska,altitude,1970-2029,advance,25
+Dial et al.,2024,67.4012,-161.8825,"Tree cover, remote sensing",stationary,0.24,Alaska,altitude,1970-2010,stationary,18
+Dial et al.,2024,68.0773,-162.3232,"Tree cover, remote sensing",advance,0.24,Alaska,altitude,1970-2010,advance,32
+Dial et al.,2024,67.3741,-160.6505,"Tree cover, remote sensing",advance,0.25,Alaska,altitude,1970-2010,advance,16
+Dial et al.,2024,67.8356,-151.5778,"Tree cover, remote sensing",advance,0.29,Alaska,altitude,1970-2010,advance,28
+Dial et al.,2024,68.7101,-144.8049,"Tree cover, remote sensing",advance,0.3,Alaska,altitude,1970-2010,advance,36
+"Shiyatov, 2003",2003,66.5,65.5,photographs,advance,0.3,Western Siberia,altitude,1910-2000,advance,117
+Dial et al.,2024,67.6914,-161.951,"Tree cover, remote sensing",advance,0.37,Alaska,altitude,1970-2010,advance,25
 "Kirdyanov et al., 2012",2012,70.25,92.75,age structure,advance,0.4,Western Siberia,altitude,1900-2000,advance,69
-Dial et al.,2024,68.0158,-146.6841,"Tree cover, remote sensing",advance,0.42,Alaska,altitude,1970-2013,advance,30
-Dial et al.,2024,67.7742,-150.5062,"Tree cover, remote sensing",advance,0.46,Alaska,altitude,1970-2016,advance,26
-Dial et al.,2024,67.7828,-152.4018,"Tree cover, remote sensing",advance,0.53,Alaska,altitude,1970-2018,advance,27
-Dial et al.,2024,67.6858,-154.5865,"Tree cover, remote sensing",advance,0.58,Alaska,altitude,1970-2019,advance,24
+Dial et al.,2024,68.0158,-146.6841,"Tree cover, remote sensing",advance,0.42,Alaska,altitude,1970-2010,advance,30
+Dial et al.,2024,67.7742,-150.5062,"Tree cover, remote sensing",advance,0.46,Alaska,altitude,1970-2010,advance,26
+Dial et al.,2024,67.7828,-152.4018,"Tree cover, remote sensing",advance,0.53,Alaska,altitude,1970-2010,advance,27
+Dial et al.,2024,67.6858,-154.5865,"Tree cover, remote sensing",advance,0.58,Alaska,altitude,1970-2010,advance,24
 "Dufour-Tremblay et al., 2012",2012,58.707,-65.991,age structure,advance,nd,Eastern Canada,altitude,1950s-2010,advance,38
 "Dufour-Tremblay et al., 2012",2012,58.707,-65.991,age structure,stationary,0,Eastern Canada,altitude,1950s-2010,stationary,39
 "Esper & Schweingruber, 2004",2004,67.13,60,recruitment pulses,advance,nd,Western Siberia,latitude,1900-2000,advance,42
@@ -45,17 +44,17 @@ Dial et al.,2024,67.6858,-154.5865,"Tree cover, remote sensing",advance,0.58,Ala
 "Frost & Epstein, 2014",2014,69.61,86.53,remote sensing,infilling,nd,Western Siberia,latitude,1966-2009,infilling,50
 "Frost & Epstein, 2014",2014,72.16,102.68,remote sensing,infilling,nd,Eastern Siberia,latitude,1966-2009,infilling,51
 "Frost & Epstein, 2014",2014,72.48,105.2,remote sensing,infilling,nd,Eastern Siberia,latitude,1965-2009,infilling,52
-Dial et al.,2024,67.4718,-162.2254,"Tree cover, remote sensing",advance,0.62,Alaska,altitude,1970-2030,advance,19
-Dial et al.,2024,68.0099,-146.9888,"Tree cover, remote sensing",advance,0.66,Alaska,altitude,1970-2014,advance,29
+Dial et al.,2024,67.4718,-162.2254,"Tree cover, remote sensing",advance,0.62,Alaska,altitude,1970-2010,advance,19
+Dial et al.,2024,68.0099,-146.9888,"Tree cover, remote sensing",advance,0.66,Alaska,altitude,1970-2010,advance,29
 "Normark, 2012",2012,69.0375,19.173,repeat photography,advance,0.7,Fennoscandia,altitude,1913-2011,advance,102
-Dial et al.,2024,67.5065,-161.0653,"Tree cover, remote sensing",advance,0.76,Alaska,altitude,1970-2025,advance,22
+Dial et al.,2024,67.5065,-161.0653,"Tree cover, remote sensing",advance,0.76,Alaska,altitude,1970-2010,advance,22
 "Gervais & MacDonald, 2000",2000,68.413,35.283,age structure,infilling,nd,Kola Peninsula,latitude,1900-2000,infilling,57
 Goodwin & Brown,2023,66.37,-136.73,"Age structure, seed production",stationary,nd,Western Canada,latitude,2000-2020,stationary,58
 "Hantemirov, Surkov, & Gorlanova, 2008",2008,67.5,70.6,age structure,infilling,0,Western Siberia,latitude,1880-2004,infilling,59
-Dial et al.,2024,67.5837,-159.7732,"Tree cover, remote sensing",advance,0.9,Alaska,altitude,1970-2022,advance,23
-Dial et al.,2024,67.37,-160.4205,"Tree cover, remote sensing",advance,1.12,Alaska,altitude,1970-2023,advance,15
-Dial et al.,2024,67.4906,-158.0309,"Tree cover, remote sensing",advance,1.56,Alaska,altitude,1970-2021,advance,21
-Dial et al.,2024,67.4744,-156.8412,"Tree cover, remote sensing",advance,1.65,Alaska,altitude,1970-2020,advance,20
+Dial et al.,2024,67.5837,-159.7732,"Tree cover, remote sensing",advance,0.9,Alaska,altitude,1970-2010,advance,23
+Dial et al.,2024,67.37,-160.4205,"Tree cover, remote sensing",advance,1.12,Alaska,altitude,1970-2010,advance,15
+Dial et al.,2024,67.4906,-158.0309,"Tree cover, remote sensing",advance,1.56,Alaska,altitude,1970-2010,advance,21
+Dial et al.,2024,67.4744,-156.8412,"Tree cover, remote sensing",advance,1.65,Alaska,altitude,1970-2010,advance,20
 "Holtmeier, 2005",2005,68.167,24,repeat photography,stationary,0,Fennoscandia,altitude,1970-1997,stationary,64
 "Holtmeier, 2005",2005,68.5,26.25,repeat photography,infilling,0,Fennoscandia,altitude,1969-1998,infilling,65
 "Holtmeier, 2005",2005,68.5,26.25,repeat photography,stationary,0,Fennoscandia,altitude,1976-1997,stationary,66
@@ -113,10 +112,10 @@ Shevtsova et al.,2021,67.8098,168.663,remote sensing,stationary,nd,Eastern Siber
 Timoney,2023,63.8366,-110.4148,Percent cover,"stationary, infilling",nd,Central Canada,latitude,1955-2022,stationary,121
 Timoney et al.,2019,61.25,-102,"Tree cover, remote sensing",retreat,nd,Central Canada,latitude,1980-2015,retreat,122
 Travers-Smith & Lantz,2020,68.9,-133.355,"Tree cover, remote sensing",stationary,0,Western Canada,latitude,1972-2004,stationary,123
-Travers-Smith et al.,2026,61.6256,-105.9999,"Land cover, remote sensing",infilling,nd,Central Canada,latitude,"1930-2020, 1970-2023",infilling,124
-Travers-Smith et al.,2026,62.8084,-108.5688,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2022",stationary,125
-Travers-Smith et al.,2026,63.3603,-113.0992,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2021",stationary,126
-Travers-Smith et al.,2026,66.7921,-116.47,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,"1930-2020, 1970-2020",stationary,127
+Travers-Smith et al.,2026,61.6256,-105.9999,"Land cover, remote sensing",infilling,nd,Central Canada,latitude,1969-2024,infilling,124
+Travers-Smith et al.,2026,62.8084,-108.5688,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,1937-2019,stationary,125
+Travers-Smith et al.,2026,63.3603,-113.0992,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,1930-2024,stationary,126
+Travers-Smith et al.,2026,66.7921,-116.47,"Land cover, remote sensing",stationary,nd,Central Canada,latitude,1971-2023,stationary,127
 "Tyukavina, 2011",2011,72.5,101.8,remote sensing,"advance, infilling",nd,Eastern Siberia,latitude,1973-2002,advance,128
 "Walker et al., 2012",2012,69.153,-131.446,recruitment,stationary,0,Western Canada,latitude,1990-2008,stationary,129
 "Walker et al., 2012",2012,69.38,-132.972,recruitment,stationary,0,Western Canada,latitude,1990-2008,stationary,130
