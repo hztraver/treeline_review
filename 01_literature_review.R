@@ -42,6 +42,13 @@ all = all[!all$rowID %in% c(6,7,8, 40, 41, 37, 2, 76, 77, 78),]
 table(all$Behaviour2, all$Region)
 table(all$Behaviour2)
 
+table(all$Context, all$Behaviour2)
+
+# proportion of sites showin advance by context and region
+all %>% group_by(Context, Region) %>% mutate(response = ifelse(Behaviour2 == "advance", 1 , 0)) %>%
+  summarise(prop_advance = sum(response) / n(),
+            n = n())
+
 #### Study period length by method type ####
 all$Period = gsub("s", "", all$Period) # remove the extra "s" in 1930s etc. 
 matches = c("remote sensing", "photographs", "photography", "mapped") # keywrods for remote sensing method types
@@ -62,7 +69,10 @@ periods %>% group_by(type) %>% summarise(mean = mean(duration),
 periods$response = ifelse(periods$Behaviour2 == "advance", 1, 0)
 periods$end = as.numeric(periods$end)
 
-ggplot(aes(x = as.factor(response), y = duration), data = periods)+
+periods %>% group_by(response) %>% summarise(duration = mean(duration),
+                                             end_year = mean(end))
+
+p1 = ggplot(aes(x = as.factor(response), y = duration), data = periods)+
   geom_boxplot()+
   theme_classic()+
   xlab("No Advance vs Advance")+
@@ -71,7 +81,7 @@ ggplot(aes(x = as.factor(response), y = duration), data = periods)+
         axis.title = element_text(size = 14),
         axis.text = element_text(size = 14))
 
-ggplot(aes(x = as.factor(response), y = end), data = periods)+
+p2 = ggplot(aes(x = as.factor(response), y = end), data = periods)+
   geom_boxplot()+
   theme_classic()+
   xlab("No Advance vs Advance")+
@@ -79,7 +89,8 @@ ggplot(aes(x = as.factor(response), y = end), data = periods)+
   theme(legend.text = element_text(size = 14),
         axis.title = element_text(size = 14),
         axis.text = element_text(size = 14))
-  
+
+grid.arrange(p1, p2, ncol = 2)  
 
 log_model = glm(response ~ duration + end, data = periods, family = binomial)
 
